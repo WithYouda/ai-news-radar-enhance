@@ -45884,5 +45884,18 @@
   "JavaScript: Designing a Language in 10 Days": "JavaScript：10 天设计一门语言",
   "Crickets: Messages over Sound": "蟋蟀：声音传递信息",
   "Xkcd #3338 – Internet Friends": "Xkcd #3338 – 互联网朋友",
-  "Xkcd: Internet Friends": "Xkcd：网友"
+  "Xkcd: Internet Friends": "Xkcd：网友",
+  "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要",
+  "Free AI pentest for Replit, Claude Code": "Replit、Claude Code 的免费 AI 渗透测试",
+  "The Hacker News community in your city": "您所在城市的黑客新闻社区",
+  "Anthropic unveils hundreds of potential biological AI discoveries": "Anthropic 公布了数百项潜在的生物人工智能发现",
+  "Formally Verifying Signal's Security at the Machine-Code Level": "在机器代码级别正式验证信号的安全性",
+  "GCC, Clang and Rust string sorting is quadratically slow": "GCC、Clang 和 Rust 字符串排序速度呈二次方慢",
+  "Meta’s massive AI data center is putting Congress’ new permitting law to the test": "Meta 的大型人工智能数据中心正在考验国会的新许可法",
+  "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it": "Thinking Machines 在首次展示大约七个月后推出了其实时人工智能模型的有限预览版",
+  "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)": "资料来源：几家美国大型银行怀疑中国和其他国家行为者是许多由人工智能推动的银行网络攻击的幕后黑手，可能正在寻求金融系统情报（Gina Heeb/华尔街日报）",
+  "Anthropic's Claude Gains Quick Write Dictation and Live Translation": "Anthropic 的 Claude 获得快速书写听写和实时翻译",
+  "Corrected VS Code agent counts in Copilot usage metrics": "更正了 Copilot 使用指标中的 VS Code 代理计数",
+  "GitHub Copilot app versions now available in the usage metrics API": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
+  "Astra 6.3 became a quindecillionaire on Vending-Bench 2": "Astra 6.3 在 Vending-Bench 2 上成为了 50 亿美元富翁"
 }
