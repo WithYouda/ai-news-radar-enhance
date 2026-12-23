@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T16:40:37.273521Z",
+  "generated_at": "2026-12-23T21:37:14.021647Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
   "latest_date": "2026-12-23",
-  "count_today": 7,
+  "count_today": 8,
   "updates_today": [
     {
       "date": "2026-12-23",
@@ -41,9 +41,14 @@
       "date": "2026-12-23",
       "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "AI 产品演示时效果惊艳，一接入企业真实的业务系统却处处碰壁。为了解决这个问题，越来越多人开始关注 FDE（前置部署工程师）这一岗位。他们既要懂技术，也要深入客户业务，推动 AI 产品真正落地。作者整理了一份包含 15 个学习阶段的 FDE 成长路线图，每个主题都配有免费学习资料。想转型 AI 应用开发的朋友，可以对照这份清单查漏补缺。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 42,
+  "count_7d": 43,
   "updates_7d": [
     {
       "date": "2026-12-23",
@@ -78,6 +83,11 @@
     {
       "date": "2026-12-23",
       "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "AI 产品演示时效果惊艳，一接入企业真实的业务系统却处处碰壁。为了解决这个问题，越来越多人开始关注 FDE（前置部署工程师）这一岗位。他们既要懂技术，也要深入客户业务，推动 AI 产品真正落地。作者整理了一份包含 15 个学习阶段的 FDE 成长路线图，每个主题都配有免费学习资料。想转型 AI 应用开发的朋友，可以对照这份清单查漏补缺。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
